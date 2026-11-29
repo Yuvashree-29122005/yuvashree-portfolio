@@ -1,0 +1,44 @@
+YUVASHREE R
+COMPUTER SCIENCE ENGINEERING STUDENT
+
+ABOUT ME
+I am pursuing B.E. Computer Science and Engineering at Kingston Engineering College, Vellore (2023–2027). I am interested in software development, programming and building practical applications.
+
+EDUCATION
+B.E. Computer Science and Engineering
+Kingston Engineering College, Vellore
+2023–2027
+
+TECHNICAL SKILLS
+Programming: C, C++, Java, Python
+Web Technologies: HTML, CSS, JavaScript
+Other Skills: UI/UX Design, Problem Solving, DSA Fundamentals
+
+INTERNSHIPS AND TRAINING
+NoviTech – Full Stack Development (2025)
+NoviTech – Data Analytics (2025)
+NoviTech – Artificial Intelligence (2025)
+NoviTech – Machine Learning (2025)
+Strydo – Backend Development (2026)
+Full Stack Development (January–February 2026)
+
+PROJECTS
+
+1. SmartCharge Android Application
+Technology: Kotlin, Android
+An Android application project developed using Kotlin.
+
+2. Rapido Ride Booking Clone
+Technology: Angular, Spring Boot, MySQL
+A ride-booking application project involving login, registration and booking functionality.
+
+CERTIFICATIONS
+Full Stack Development – NoviTech
+Data Analytics – NoviTech
+Artificial Intelligence – NoviTech
+Machine Learning – NoviTech
+
+CONTACT
+Email: yuvashreer21@gmail.com
+GitHub: https://github.com/Yuvashree-29122005
+LinkedIn: https://www.linkedin.com/in/Yuvashreer
