@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yuvashree R | Software Developer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    background: #111a30;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #a5b4fc;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a5b4fc;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #a5b4fc;
+}
+
+.hero h3 {
+    color: #c4b5fd;
+    font-size: 23px;
+}
+
+.hero p, .description {
+    color: #b9c2d8;
+    max-width: 700px;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #818cf8;
+    color: #0b1020;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 32px;
+    color: #a5b4fc;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #151f38;
+    border: 1px solid #293653;
+    padding: 23px;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #c4b5fd;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b9c2d8;
+}
+
+.skill {
+    display: inline-block;
+    background: #263453;
+    padding: 8px 15px;
+    margin: 6px;
+    border-radius: 20px;
+    color: #e0e7ff;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111a30;
+    color: #aab5d1;
+}
+
+a {
+    color: #c4b5fd;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">YUVASHREE.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#internships">Internships</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h3>Hello, Welcome to My Portfolio!</h3>
+    <h1>I'm <span>Yuvashree R</span></h1>
+    <h3>Computer Science Engineering Student</h3>
+
+    <p>
+        Passionate about Software Development, Programming,
+        Problem Solving and Building Practical Applications.
+        I am continuously learning new technologies and improving
+        my technical skills.
+    </p>
+
+    <a href="#about" class="btn">Explore My Profile</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p class="description">
+        I am Yuvashree R, pursuing Bachelor of Engineering in
+        Computer Science and Engineering at Kingston Engineering
+        College, Vellore.
+
+        I am interested in software development, programming and
+        application development. I enjoy learning new technologies
+        and applying my knowledge through practical projects.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Programming Languages</h3>
+            <span class="skill">C</span>
+            <span class="skill">C++</span>
+            <span class="skill">Java</span>
+            <span class="skill">Python</span>
+        </div>
+
+        <div class="card">
+            <h3>Web Technologies</h3>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+        </div>
+
+        <div class="card">
+            <h3>Other Skills</h3>
+            <span class="skill">UI/UX Design</span>
+            <span class="skill">Problem Solving</span>
+            <span class="skill">DSA Fundamentals</span>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+        <h3>B.E. Computer Science and Engineering</h3>
+        <p>Kingston Engineering College, Vellore</p>
+        <p>2023 – 2027</p>
+    </div>
+</section>
+
+<section id="internships">
+    <h2>Internships & Training</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Full Stack Development</h3>
+            <p>NoviTech | 2025</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Analytics</h3>
+            <p>NoviTech | 2025</p>
+        </div>
+
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>NoviTech | 2025</p>
+        </div>
+
+        <div class="card">
+            <h3>Machine Learning</h3>
+            <p>NoviTech | 2025</p>
+        </div>
+
+        <div class="card">
+            <h3>Backend Development</h3>
+            <p>Strydo | 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>Full Stack Development</h3>
+            <p>January – February 2026</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>SmartCharge Android Application</h3>
+            <p>
+                An Android application project developed using
+                Kotlin. This project explores Android application
+                development.
+            </p>
+            <p>Technologies: Kotlin, Android</p>
+        </div>
+
+        <div class="card">
+            <h3>Rapido Ride Booking Clone</h3>
+            <p>
+                A ride booking application project with user
+                registration, login and ride booking functionality.
+            </p>
+            <p>Technologies: Angular, Spring Boot, MySQL</p>
+        </div>
+    </div>
+</section>
+
+<section id="certificates">
+    <h2>Certifications</h2>
+
+    <div class="card">
+        <p>Full Stack Development – NoviTech</p>
+        <p>Data Analytics – NoviTech</p>
+        <p>Artificial Intelligence – NoviTech</p>
+        <p>Machine Learning – NoviTech</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="card">
+        <p>Email:
+            <a href="mailto:yuvashreer21@gmail.com">
+                yuvashreer21@gmail.com
+            </a>
+        </p>
+
+        <p>GitHub:
+            <a href="https://github.com/Yuvashree-29122005" target="_blank">
+                Visit My GitHub
+            </a>
+        </p>
+
+        <p>LinkedIn:
+            <a href="https://www.linkedin.com/in/Yuvashreer" target="_blank">
+                Visit My LinkedIn
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Yuvashree R | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
